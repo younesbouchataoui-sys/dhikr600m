@@ -1,0 +1,84 @@
+name: dhikr
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  flutter_bloc: ^9.1.1
+  shared_preferences: ^2.5.5
+  wakelock_plus: ^1.6.1
+  geolocator: ^14.0.3
+  flutter_compass: ^0.8.1
+  flutter_svg: ^2.3.0
+  http: ^1.6.0
+  adhan: ^2.0.0+1
+  intl: ^0.20.2
+  extended_image: ^10.0.1
+  sqflite: ^2.4.2+1
+  path_provider: ^2.1.6
+  path: ^1.9.0
+  hijri: ^3.0.1
+  just_audio: ^0.9.40
+  audio_session: ^0.1.20
+  just_audio_background: ^0.0.1-beta.17
+  flutter_local_notifications: ^17.1.2
+  equatable: ^2.0.8
+  page_turn_animation: ^0.1.4
+  page_flip_builder: ^0.1.4
+  flutter_page_curl: ^0.1.0
+  screenshot: ^3.0.0
+  share_plus: ^13.2.0
+  lottie: ^3.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+  flutter_native_splash: ^2.4.1
+  image: ^4.2.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon.png
+    - assets/data/
+    - assets/images/
+    - assets/images/quran/hafs/
+    - assets/images/quran/warsh/
+    - assets/icons/
+
+  fonts:
+    - family: Amiri
+      fonts:
+        - asset: assets/fonts/Amiri-Regular.ttf
+        - asset: assets/fonts/Amiri-Bold.ttf
+          weight: 700
+    - family: Uthmanic
+      fonts:
+        - asset: assets/fonts/Uthmanic.ttf
+    - family: IndoPak
+      fonts:
+        - asset: assets/fonts/IndoPak.ttf
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon.png"
+
+flutter_native_splash:
+  color: "#0F2027"
+  color_dark: "#0F2027"
+  android_12:
+    color: "#0F2027"
+    color_dark: "#0F2027"
